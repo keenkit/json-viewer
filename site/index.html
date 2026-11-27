@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Format, minify, and validate JSON for free in your browser. No uploads.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Free JSON Formatter and Validator | KeenKit</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="formatter.mjs"></script>
+</head>
+<body>
+  <header class="bar">
+    <nav class="shell">
+      <a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34">KeenKit</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <h1>JSON formatter and validator</h1>
+      <p>Format, minify, or check JSON. Your input stays in this tab.</p>
+    </div>
+    <section class="tool" aria-label="JSON formatter">
+      <div class="editors">
+        <div class="editor">
+          <label for="input">Input JSON</label>
+          <textarea id="input" placeholder="Paste your JSON here" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+        </div>
+        <div class="editor">
+          <label for="output">Output</label>
+          <textarea id="output" readonly spellcheck="false"></textarea>
+        </div>
+      </div>
+      <div class="controls">
+        <button type="button" id="format" class="primary">Format</button>
+        <button type="button" id="minify">Minify</button>
+        <button type="button" id="validate">Validate</button>
+        <button type="button" id="copy" disabled>Copy output</button>
+      </div>
+      <p id="status" class="status" role="status"></p>
+    </section>
+    <footer>Open JSON responses in a searchable tree with <strong>KeenKit JSON Viewer</strong> for Chrome.</footer>
+  </main>
+</body>
+</html>

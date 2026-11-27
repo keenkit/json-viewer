@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for KeenKit JSON Viewer and the KeenKit JSON formatter.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Privacy Policy | KeenKit JSON Viewer</title>
+  <link rel="canonical" href="https://keenkit.app/json-viewer/privacy">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="bar">
+    <nav class="shell">
+      <a class="brand" href="./"><img src="icon.svg" alt="" width="34" height="34">KeenKit</a>
+      <a href="./">JSON formatter</a>
+    </nav>
+  </header>
+  <main class="shell policy">
+    <h1>Privacy policy</h1>
+    <p>This policy applies to KeenKit JSON Viewer for Chrome, Microsoft Edge and Firefox, as well as to the KeenKit JSON formatter. The Chrome and Microsoft Edge packages are identical.</p>
+    <h2>Extension</h2>
+    <p>Site access lets the extension check the media type of top-level HTTP and HTTPS pages automatically. The extension reads JSON text and samples eligible plain-text documents in the current tab. When the beginning of a plain-text document looks like JSON, it can read the full body within its size limit to validate it. The extension leaves ordinary HTML unread and unchanged. Plain text stays unchanged unless it validates as JSON within the viewer’s limits.</p>
+    <p>On Firefox, the extension checks response headers for top-level HTTP and HTTPS page loads in a tab. When a response has a single Content-Type of <code>application/json</code>, <code>text/json</code> or a type ending in <code>+json</code>, the extension can change that header. It changes non-text JSON types to <code>text/keenkit+json</code> so the response opens as text and KeenKit can format it in the tab without opening Firefox’s built-in JSON viewer. It keeps existing header parameters and adds UTF-8 when there is no charset parameter. For JSON types already served as text, the only change is adding a missing charset.</p>
+    <p>This step reads only response headers and uses the declared type even if the body contains malformed JSON or is too large for the viewer. It skips HEAD requests, responses with status codes below 200 or with status 204, 205 or 304, and redirects with a Location header. If a Content-Disposition header is present, it must specify inline display for the extension to change the Content-Type.</p>
+    <p>When reading the page text, the Firefox version requires the page body to contain a single preformatted text block. The Chrome and Microsoft Edge versions also allow the browser’s JSON formatting control beside that block on JSON-typed pages.</p>
+    <p>KeenKit receives no page content or search terms. The extension keeps no persistent copy of either and makes no network requests. Copy actions write the selected value or path to the system clipboard when you use the Copy controls. The extension uses no analytics, advertising, or remotely hosted code.</p>
+    <p>KeenKit JSON Viewer’s use of website content complies with the Chrome Web Store User Data Policy, including its Limited Use requirements.</p>
+    <h2>Web formatter</h2>
+    <p>The site serves the page and its local assets. The formatter processes pasted JSON in your browser. Your input and output stay in the tab, and Copy output writes the output to the system clipboard when you use it. The formatter sends KeenKit no input or output and uses no analytics or cookies.</p>
+  </main>
+</body>
+</html>
